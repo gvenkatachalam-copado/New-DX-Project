@@ -7,6 +7,7 @@
     <enableCoepHeader>false</enableCoepHeader>
     <enableCoopHeader>false</enableCoopHeader>
     <enableCrossOrgRedirects>false</enableCrossOrgRedirects>
+    <enableGraphQLApiForGuestUsers>true</enableGraphQLApiForGuestUsers>
     <enablePermissionsPolicy>false</enablePermissionsPolicy>
     <enableRequireHttpsConnection>true</enableRequireHttpsConnection>
     <networkAccess>
@@ -19,6 +20,11 @@
             <description>CRT NA backend IP Whitelist</description>
             <end>52.7.118.168</end>
             <start>52.7.118.168</start>
+        </ipRanges>
+        <ipRanges>
+            <description>Gong IP2</description>
+            <end>35.243.255.155</end>
+            <start>35.243.255.155</start>
         </ipRanges>
         <ipRanges>
             <description>Atlassian Test APAC</description>
